@@ -1,0 +1,23 @@
+# Кеш Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Віртуальне середовище
+.env
+.venv
+env/
+venv/
+
+# Replit і тимчасові файли
+.pythonlibs/
+.cache/
+replit.*
+uv.lock
+attached_assets/
+generated-icon.png
+
+# Службові файли
+.idea/
+.vscode/
+.DS_Store

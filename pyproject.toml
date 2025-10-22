@@ -1,0 +1,9 @@
+[project]
+name = "telegram-school-bot"
+version = "2.0.0"
+description = "Telegram bot for collecting school news and insights with webhook support"
+authors = ["Your Name <you@example.com>"]
+requires-python = ">=3.11"
+dependencies = [
+    "python-telegram-bot[webhooks]>=22.5",
+]
